@@ -61,5 +61,5 @@ publish:
     addr: "0.0.0.0:8080"
     namespace: "${.app.name}"
     reference: "${.app.version}"
-    certificate: .corteca/certs/local-registry.crt
-    key: .corteca/certs/local-registry.key
+    # certificate: .corteca/certs/local-registry.crt
+    # key: .corteca/certs/local-registry.key
